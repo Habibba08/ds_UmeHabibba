@@ -1,0 +1,20 @@
+sentiment_change,Average Closed PnL
+Fear → Greed,512.425995
+Extreme Greed → Extreme Greed,206.11566194778115
+Fear → Neutral,142.2647817142857
+Fear → Fear,128.37038112109403
+Greed → Neutral,76.253117
+Neutral → Fear,72.0606294
+Greed → Greed,53.97810444772546
+Extreme Greed → Greed,44.30496377777778
+Greed → Extreme Greed,42.527436333333334
+Neutral → Neutral,26.779009935883426
+Extreme Fear → Fear,22.611430000000002
+Neutral → Greed,2.055622
+Extreme Fear → Extreme Fear,1.8944125596725547
+Fear → Extreme Fear,0.75125
+Extreme Fear → Neutral,0.0
+Greed → Extreme Fear,0.0
+Extreme Greed → Neutral,0.0
+Neutral → Extreme Greed,-4.05054
+Greed → Fear,-26.768704
